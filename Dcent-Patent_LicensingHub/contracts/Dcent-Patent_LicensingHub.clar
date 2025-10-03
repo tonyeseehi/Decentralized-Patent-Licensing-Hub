@@ -349,7 +349,6 @@
         (ok true)
     )
 )
-
 ;; Update license prices
 (define-public (update-license-prices 
     (patent-id uint)
