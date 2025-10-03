@@ -373,7 +373,6 @@
         (ok true)
     )
 )
-
 ;; Transfer patent ownership
 (define-public (transfer-patent (patent-id uint) (new-owner principal))
     (let
