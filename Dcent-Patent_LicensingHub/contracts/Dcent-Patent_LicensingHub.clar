@@ -82,7 +82,6 @@
         active: bool
     }
 )
-
 ;; Royalty tracking
 (define-map royalty-balances
     { owner: principal }
