@@ -306,7 +306,6 @@
         (ok license-id)
     )
 )
-
 ;; Revoke a license (patent owner only)
 (define-public (revoke-license (license-id uint))
     (let
