@@ -61,7 +61,6 @@
         active: bool
     }
 )
-
 ;; Track patents owned by each user
 (define-map user-patents
     { owner: principal, patent-id: uint }
