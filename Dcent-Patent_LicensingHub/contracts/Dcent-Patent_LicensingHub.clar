@@ -223,7 +223,6 @@
         (ok patent-id)
     )
 )
-
 ;; Purchase a license
 (define-public (purchase-license 
     (patent-id uint)
